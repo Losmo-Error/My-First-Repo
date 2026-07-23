@@ -1,2 +1,2 @@
-# My-First-Repo
+# my-first-repo
 Learning how GitHub works
